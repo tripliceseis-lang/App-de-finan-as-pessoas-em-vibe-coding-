@@ -1,0 +1,1 @@
+# App-de-finan-as-pessoas-em-vibe-coding-
